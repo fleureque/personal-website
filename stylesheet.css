@@ -1,0 +1,47 @@
+@font-face {
+    font-family: "WorkSans";
+    src:url("fonts/WorkSans/WorkSans-Italic.ttf");
+    font-style:"italic";
+    font-weight:"regular";
+}
+
+@font-face {
+    font-family: "WorkSans";
+    src:url("fonts/WorkSans/WorkSans-SemiBoldItalic.ttf");
+    font-style:"italic";
+    font-weight:"bold";
+}
+
+@font-face {
+    font-family: "WorkSans";
+    src:url("fonts/WorkSans/WorkSans-Regular.ttf");
+    font-style:"regular";
+    font-weight:"regular";
+}
+
+@font-face {
+    font-family: "WorkSans";
+    src:url("fonts/WorkSans/WorkSans-SemiBold.ttf");
+    font-style:"regular";
+    font-weight:"bold";
+}
+
+@font-face {
+    font-family: "Botera";
+    src:url("fonts/Botera-RegularStencil.otf");
+}
+
+p {
+    font-family: "WorkSans", Helvetica;
+    font-size: 20px;
+}
+
+h1 {
+    font-family: "Botera", Garamond;
+    font-size: 75px;
+}
+
+h6 {
+    font-family: "WorkSans", Helvetica;
+    font-size: 15px;
+}
